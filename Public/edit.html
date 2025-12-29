@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Edit Employee</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>Edit Employee</h1>
+    <form action="/edit" method="POST">
+        <input type="hidden" name="id" value="{id}" />
+        <label>Name:
+            <input type="text" name="name" value="{name}" maxlength="50" required />
+        </label>
+        <label>Age:
+            <input type="number" name="age" value="{age}" min="18" max="100" required />
+        </label>
+        <label>Salary:
+            <input type="number" name="salary" value="{salary}" min="1" required />
+        </label>
+        <button type="submit">Update Employee</button>
+    </form>
+    <a href="/">Back to Home</a>
+</body>
+
+</html>

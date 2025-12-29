@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Delete Employee</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>Confirm Delete</h1>
+    <p>Are you sure you want to delete <strong>{name}</strong>?</p>
+    <form action="/delete" method="POST">
+        <input type="hidden" name="id" value="{id}" />
+        <button type="submit">Yes, Delete</button>
+        <a href="/list"><button type="button">Cancel</button></a>
+    </form>
+</body>
+
+</html>
